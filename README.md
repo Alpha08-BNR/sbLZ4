@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25840167)
+
 # sb and sbLZ4
 
 Dependency-free C11 codecs built on a 64-character ASCII-safe alphabet.
